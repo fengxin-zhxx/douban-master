@@ -1,3 +1,5 @@
+
+
 # douban-master
 
 ## 功能
@@ -19,7 +21,7 @@
 | movie_basic.py             | 豆瓣TOP250列表页爬取                 |
 | movie_detail.py            | 豆瓣电影详情内页爬取                 |
 | database.py                | 数据库连接操作及查询接口             |
-| attachfile.py              | 静态内容，如请求头headers等          |
+| attachfile.py              | 静态内容，如请求头headers、国家名映射name_map等 |
 | visualization_sql.ipynb    | 数据可视化，数据使用SQL查询方式      |
 | visualization_pandas.ipynb | 数据可视化，数据使用pandas聚合等方式 |
 | predict.ipynb              | 票房预测模型的建立和预测举例         |
@@ -65,12 +67,3 @@ Python爬虫与数据处理: requests,  lxml,  re,  pandas
 ![p1](./result/预测1.png)
 
 ![p2](./result/预测2.png)
-
-
-
-
-
-
-
-
-
